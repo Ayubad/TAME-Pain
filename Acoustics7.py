@@ -124,12 +124,12 @@ if "google.colab" in sys.modules:
     LOCAL_AUDIO_DIR = Path("/content/audio_data")
 else:
     DATASET_DIR = Path(r"D:\Lectures\Research\pain-from-speech\TAME_Pain_Dataset")
-    LOCAL_AUDIO_DIR = DATASET_DIR / "mic1_trim_v2"
+    LOCAL_AUDIO_DIR = DATASET_DIR / "mic1_trim_v2"     # mic1_trim_v2 is mic1_trim_v1, it has only be renamed.
 
 META_AUDIO_PATH = DATASET_DIR / "meta_audio.csv"
 META_PARTICIPANT_PATH = DATASET_DIR / "meta_participant.csv"
 OUT_DIR = DATASET_DIR / "results_v7"
-CACHE_DIR = DATASET_DIR / "cache_v2"      # shared with v4: handcrafted + eGeMAPS cache is reused
+CACHE_DIR = DATASET_DIR / "cache_v2"      # this can be available if need 
 
 PRESET = "full"               # "fast" | "full"
 
